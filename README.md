@@ -1,11 +1,13 @@
 # SaaS Revenue Retention & Churn Audit
 
-An Excel commercial-analytics workbook auditing 600 B2B SaaS accounts across industries, contract types, regions, and risk tiers to surface retention and revenue-at-risk signals.
-
-> **Note:** Rename the uploaded workbook file before publishing (removing duplicate extension artifacts like `.xslx.xlsx`) so links and previews stay clean.
+An Excel commercial-analytics workbook and executive report auditing 600 B2B SaaS accounts across industries, contract types, regions, and risk tiers to surface retention and revenue-at-risk signals.
 
 ## Repository Contents
 - `saas_financial_model.xlsx` — Multi-sheet workbook (`01_Executive_Summary`, `02_Cohort_Analytics`, `03_Data_Engine`, `04_Documentation`).
+- `saas_churn_risk_Executive_audit_report.pdf` — Executive report summarizing retention findings, risk scoring, and revenue exposure.
+- `dashboard_preview.jpeg` — Screenshot preview of the executive dashboard.
+
+![Dashboard Preview](dashboard_preview.jpg)
 
 ## Workbook Architecture
 - **01_Executive_Summary:** Top-line commercial KPIs (Active MRR, Gross Churn Rate, Revenue at Risk, Average Enterprise LTV).
